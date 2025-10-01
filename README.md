@@ -81,19 +81,17 @@ Politeknik Negeri Cilacap | Sep 2019 – Oct 2022 | GPA: 3.78
 
 # 📂 Showcase
 
-Berikut beberapa proyek yang telah saya uji:
+Here are some of the projects I have tested:
 
 ### 🌐 Web & Mobile Platforms
 - 💳 [Komcards](https://komcards.id) – Virtual debit card platform (**Web**)  
 - 🚚 [Komship](https://komship.id) – Shipment aggregator platform (**Web & Mobile**)  
-- 📢 [Komads](https://komads.id) – Ads management platform for SMEs, bekerja sama dengan META Singapore (**Web**)  
-- ⚽ [Selangor FC Official Website](https://selangorfc.com/) – Freelance testing untuk **Web & Mobile**, mencakup UI, fungsionalitas, dan responsivitas  
+- 📢 [Komads](https://komads.id) – Ads management platform for SMEs, in collaboration with META Singapore (**Web**)  
+- ⚽ [Selangor FC Official Website](https://selangorfc.com/) – Freelance testing for **Web & Mobile**, covering UI, functionality, and responsiveness  
 
 ### 🔗 API Testing – Postman Collections
-- Melakukan pengujian API dengan assertions dan validasi workflow.  
-- Contoh hasil testing menggunakan **Postman Runner**:
-  
-**Example Test Result**
+- Conducted API testing with assertions and workflow validation.  
+
 ![Postman Runner](https://drive.google.com/uc?export=view&id=1cSiQF679ykhPIV-8oH_R8JZhFYaTFvU1)
 ![Postman Pre Request](https://drive.google.com/uc?export=view&id=1Erws5AqlPkOjv7jbSju6_Ux_wZaCCkfT)
 
@@ -103,8 +101,20 @@ Berikut beberapa proyek yang telah saya uji:
   - Validate **rate limiting per user**.
   - Ensure **proper response codes** and error handling when limits are exceeded.
 
-**Example Test Result**
 ![k6 Rate Limit Test](https://drive.google.com/uc?export=view&id=1jlkCw9Hcv7-qJYEO6gCNbBfeigKuc6W-)
+
+### ⚙️ Automation Testing – Cypress
+
+- Conducted automation testing during a bootcamp on the **OrangeHRM Demo website**.  
+- Tested features:
+  - **Login**  
+  - **Forgot Password**  
+  - **Dashboard Menu (Directory)**  
+- Implemented using **Page Object Model (POM)** for maintainable test structure.  
+- Utilized **intercept** to mock and validate API responses.  
+- Focused on **functional validation, UI behavior, and workflow accuracy**.
+
+![Cypress Test Result](https://drive.google.com/uc?export=view&id=1MhLWV66RPcWLBa4Xo3KcQ3VBF8HHKY7e)
 
 
 ---
