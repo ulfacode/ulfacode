@@ -92,9 +92,20 @@ Berikut beberapa proyek yang telah saya uji:
 ### 🔗 API Testing – Postman Collections
 - Melakukan pengujian API dengan assertions dan validasi workflow.  
 - Contoh hasil testing menggunakan **Postman Runner**:
-
+  
+**Example Test Result**
 ![Postman Runner](https://drive.google.com/uc?export=view&id=1cSiQF679ykhPIV-8oH_R8JZhFYaTFvU1)
 ![Postman Pre Request](https://drive.google.com/uc?export=view&id=1Erws5AqlPkOjv7jbSju6_Ux_wZaCCkfT)
+
+### ⚡ Performance Testing – Rate Limit Testing with k6
+- Tested API endpoints to ensure **user request limits** are properly enforced.
+- Focus:
+  - Validate **rate limiting per user**.
+  - Ensure **proper response codes** and error handling when limits are exceeded.
+
+**Example Test Result**
+![k6 Rate Limit Test](https://drive.google.com/uc?export=view&id=1jlkCw9Hcv7-qJYEO6gCNbBfeigKuc6W-)
+
 
 ---
 
