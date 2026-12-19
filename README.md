@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ulfatun Nasikhah  
 
-🎯 **Software Quality Assurance (SQA)** professional with hands-on experience in testing **web and mobile applications**, including **virtual debit card platforms, shipment aggregators, ad management tools (in collaboration with META Singapore) and Selangor Football Club**.  
+🎯 **Software Quality Assurance (SQA)** professional with hands-on experience in testing **web and mobile applications**, including **virtual debit card platforms, shipment aggregators, ad management tools (in collaboration with META Singapore) and the Selangor Football Club**.  
 Proven expertise in **test case design, bug tracking, and API testing using Postman**, ensuring high-quality deliverables for applications with **a large and growing user base**.  
 
 ---
